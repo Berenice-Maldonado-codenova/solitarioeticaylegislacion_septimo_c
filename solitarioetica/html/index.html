@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solitario Integradora Ética</title>
+    <link rel="icon" type="image/img" href="../img/logo_solitario.png">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header class="top-bar">
+        <h1>Solitario Ética y Legislación en TI</h1>
+        <div class="controls">
+            <label for="difficulty-select">Nivel:</label>
+            <select id="difficulty-select">
+                <option value="facil">Fácil (4 preguntas/unidad)</option>
+                <option value="medio">Medio (7 preguntas/unidad)</option>
+                <option value="dificil">Difícil (10 preguntas/unidad)</option>
+            </select>
+
+            <button type="button" id="btn-restart">Reiniciar Juego</button>
+        </div>
+
+        <div class="stats">
+            <span>Pares resueltos: <strong id="score">0</strong> / <strong id="total-pairs">0</strong></span>
+            <span id="timer-box" class="hidden">Tiempo: <strong id="timer">03:00</strong></span>
+            <span id="lives-box" class="hidden">Errores: <strong id="errors">0</strong> / 5</span>
+        </div>
+    </header>
+
+    <main class="game-board">
+        <section class="upper-zone">
+            <div class="stock-area">
+                <div id="stock-pile" class="card-slot deck" title="Haz clic para robar carta">
+                    <span>Mazo (<span id="stock-count">0</span>)</span>
+                </div>
+                <div id="waste-pile" class="card-slot empty"></div>
+            </div>
+
+            <div class="foundations" id="foundations-container"></div>
+        </section>
+
+        <section class="tableau" id="tableau-container"></section>
+    </main>
+
+    <script src="../js/game.js"></script>
+</body>
+</html>
