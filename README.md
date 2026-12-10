@@ -10,4 +10,4 @@ Aplicación web diseñada para relacionar preguntas y respuestas correspondiente
       * Nivel Medio: Está estructurado por 7 preguntas por unidad, 5 columnas y no cuenta con un límite de tiempo o errores.
       *  Nivel Difícil: Está estructurado por 10 preguntas por unidad, 6 columnas, cuenta con temporizador de 3 minutos y un           límite máximo de 5 errores.
   * El juego cuenta con un selector de dificultad y un botón para reiniciar la partida.
-  * Realizado por Berenice Jaanai Maldonado Camaños y Daniel Villasana Juárez.
+  * Realizado por Berenice Jaanai Maldonado Camaños y Daniel Villasana Juárez del grupo 7°C de la carrera de Licenciatura en Tecnologías de la Información e Innovación Digital.
